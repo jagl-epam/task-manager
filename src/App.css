@@ -1,0 +1,29 @@
+#root {
+  max-width: 1280px;
+}
+.header {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  padding: 20px;
+}
+.tasksContainer {
+  padding: 20px;
+  display: flex;
+}
+@media screen and (max-width: 768px) {
+  .tasksContainer {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+@media screen and (min-width: 768px) {
+  .tasksContainer {
+    flex-direction: row;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+}
+.dataContainer {
+  padding: 10px 20px;
+}
